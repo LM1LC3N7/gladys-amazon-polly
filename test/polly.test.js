@@ -4,11 +4,14 @@
 // request sent, the error classes, the bounds on the answer.
 // -----------------------------------------------------------------------------
 
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { PollyError, classify, createPolly, redact } from '../src/polly.js';
 import { KEY_ID, SECRET } from './helpers/app.js';
+
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 /** A Polly on 127.0.0.1: `handler(req, body, res)`; `requests` records each one. */
 async function fakePollyServer(handler) {
@@ -49,7 +52,7 @@ function clientFor(srv) {
     accessKeyId: KEY_ID,
     secretAccessKey: SECRET,
     endpoint: srv.url,
-    userAgent: 'gladys-amazon-polly/0.1.0',
+    userAgent: `gladys-amazon-polly/${pkg.version}`,
   });
 }
 
