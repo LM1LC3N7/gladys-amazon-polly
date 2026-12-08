@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Amazon Polly and AWS (no logo on the cover)
@@ -38,6 +40,7 @@ the notes of the version's GitHub Release.
 - "Test the voice" button.
 - Identical requests at the same moment share one Polly request.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-amazon-polly/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-amazon-polly/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-amazon-polly/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-amazon-polly/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-amazon-polly/releases/tag/v0.1.1
