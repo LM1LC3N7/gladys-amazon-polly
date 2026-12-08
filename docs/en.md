@@ -93,3 +93,5 @@ The status of the Configuration screen says why:
 
 The text to speak is sent to Amazon Web Services in the region you chose. The integration never writes it to
 the logs or to `/data` (only its length); the clips stay in memory only.
+
+Amazon Polly and AWS and its logo are trademarks of Amazon.com, Inc. or its affiliates. This integration is unofficial and is not affiliated with, endorsed or sponsored by Amazon.com, Inc. or its affiliates.

@@ -22,7 +22,7 @@ Their own dependencies are under the Apache-2.0, MIT and 0BSD licenses
 
 ## Amazon Polly
 
-"Amazon Polly" and "AWS" are trademarks of Amazon.com, Inc. or its
-affiliates, used only to name the service this integration talks to. The
-voice list of `src/constants.js` follows the public Amazon Polly
+The voice list of `src/constants.js` follows the public Amazon Polly
 documentation.
+
+Amazon Polly and AWS and its logo are trademarks of Amazon.com, Inc. or its affiliates. This integration is unofficial and is not affiliated with, endorsed or sponsored by Amazon.com, Inc. or its affiliates.

@@ -99,3 +99,5 @@ Le statut de l’écran Configuration dit pourquoi :
 
 Le texte à dire est envoyé à Amazon Web Services, dans la région choisie. L’intégration ne l’écrit jamais dans
 les journaux ni dans `/data` (seulement sa longueur) ; les clips restent en mémoire seulement.
+
+Amazon Polly and AWS et son logo sont des marques de Amazon.com, Inc. or its affiliates. Cette intégration est non officielle, sans lien avec Amazon.com, Inc. or its affiliates ni approuvée par Amazon.com, Inc. or its affiliates.

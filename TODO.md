@@ -38,6 +38,7 @@ vocale`; no `countries` (worldwide).
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://aws.amazon.com/trademark-guidelines/ allows plain-text fair use only and licenses the AWS logos to customers, partners and licensees (written permission otherwise); trademark notice kept
 - **0.1.0 set by hand** in package.json, package-lock.json and the manifest
   (`docker_image` `ghcr.io/lm1lc3n7/gladys-amazon-polly:0.1.0`); the Release
   workflow takes over afterwards.
